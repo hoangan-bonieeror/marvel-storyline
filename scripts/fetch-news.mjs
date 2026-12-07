@@ -10,9 +10,10 @@ const MAX_AGE_DAYS = 21;
 
 const FEEDS = [
   { lang: "en", source: "Google News", url: "https://news.google.com/rss/search?q=%22Marvel+Studios%22+OR+%22Avengers%3A+Doomsday%22&hl=en-US&gl=US&ceid=US:en", filter: false },
-  { lang: "en", source: "Den of Geek", url: "https://www.denofgeek.com/movies/marvel/feed/", filter: false },
-  { lang: "en", source: "Screen Rant", url: "https://screenrant.com/feed/tag/marvel/", filter: false },
-  { lang: "en", source: "CBR", url: "https://www.cbr.com/feed/category/movies/marvel/", filter: false },
+  { lang: "en", source: "Den of Geek", url: "https://www.denofgeek.com/feed/", filter: true },
+  { lang: "en", source: "Screen Rant", url: "https://screenrant.com/feed/", filter: true },
+  { lang: "en", source: "CBR", url: "https://www.cbr.com/feed/", filter: true },
+  { lang: "en", source: "Comicbook.com", url: "https://comicbook.com/feed/rss/", filter: true },
   { lang: "vi", source: "Google News", url: "https://news.google.com/rss/search?q=Marvel+OR+Avengers&hl=vi&gl=VN&ceid=VN:vi", filter: true },
 ];
 
