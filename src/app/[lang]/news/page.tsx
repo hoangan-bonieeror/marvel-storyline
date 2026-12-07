@@ -1,34 +1,47 @@
 import { getDictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import PageIntro from "@/components/PageIntro";
-import Reveal from "@/components/Reveal";
+import NewsCard, { type NewsItem } from "@/components/NewsCard";
 import news from "@/data/news.json";
 
-// news.json is refreshed by scripts/fetch-news (step 3) before each build.
-type NewsItem = { title: string; link: string; source: string; date: string; excerpt?: string; image?: string };
+// news.json is refreshed by scripts/fetch-news.mjs in GitHub Actions before each build.
+const data = news as { updatedAt: string | null; items: NewsItem[] };
+
+function Grid({ items, lang, read }: { items: NewsItem[]; lang: Locale; read: string }) {
+  return (
+    <div className="grid gap-6 md:grid-cols-3">
+      {items.map((it, i) => (
+        <NewsCard key={it.link} item={it} locale={lang} readLabel={read} featured={i === 0} index={i} />
+      ))}
+    </div>
+  );
+}
 
 export default async function NewsPage({ params }: PageProps<"/[lang]/news">) {
   const lang = (await params).lang as Locale;
   const t = getDictionary(lang);
-  const items = news as NewsItem[];
+  const local = data.items.filter((it) => it.lang === lang);
+  const international = lang === "vi" ? data.items.filter((it) => it.lang === "en") : [];
+  const updated = data.updatedAt
+    ? new Date(data.updatedAt).toLocaleString(lang === "vi" ? "vi-VN" : "en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Ho_Chi_Minh" })
+    : null;
+
   return (
     <>
       <PageIntro kicker={t.news.kicker} title={t.news.title} lead={t.news.lead} />
       <section className="mx-auto max-w-6xl px-4 pb-24">
-        {items.length === 0 ? (
+        {updated && <p className="mb-6 text-xs uppercase tracking-widest text-muted">{t.news.updated}: {updated} (GMT+7)</p>}
+        {local.length + international.length === 0 ? (
           <p className="border border-dashed border-white/20 p-10 text-center text-muted">{t.news.empty}</p>
         ) : (
-          <div className="grid gap-6 md:grid-cols-3">
-            {items.map((it, i) => (
-              <Reveal key={it.link} delay={(i % 3) * 0.08}>
-                <a href={it.link} target="_blank" rel="noopener noreferrer" className="block h-full bg-ink-2 p-5 hover:outline hover:outline-red">
-                  <p className="text-xs uppercase tracking-widest text-muted">{it.source}</p>
-                  <h3 className="mt-2 font-display text-xl font-semibold">{it.title}</h3>
-                  {it.excerpt && <p className="mt-2 text-sm text-paper/70">{it.excerpt}</p>}
-                  <p className="mt-4 text-xs font-semibold uppercase text-red">{t.news.read} ↗</p>
-                </a>
-              </Reveal>
-            ))}
+          <div className="space-y-16">
+            {local.length > 0 && <Grid items={local} lang={lang} read={t.news.read} />}
+            {international.length > 0 && (
+              <div>
+                <h2 className="mb-6 font-display text-3xl font-bold uppercase">{t.news.international}</h2>
+                <Grid items={international} lang={lang} read={t.news.read} />
+              </div>
+            )}
           </div>
         )}
       </section>

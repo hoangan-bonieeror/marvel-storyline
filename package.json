@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch-news": "node scripts/fetch-news.mjs"
   },
   "dependencies": {
     "motion": "^15.0.1",
@@ -21,6 +22,7 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "fast-xml-parser": "^5.12.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

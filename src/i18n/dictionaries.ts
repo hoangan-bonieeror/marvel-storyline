@@ -70,6 +70,8 @@ const vi = {
     empty: "Chưa có tin. Bản tin sẽ tự động cập nhật sau lần build tiếp theo.",
     source: "Nguồn",
     read: "Đọc bài gốc",
+    updated: "Cập nhật lúc",
+    international: "Tin quốc tế (tiếng Anh)",
   },
   footer: {
     note: "Dự án fan, phi lợi nhuận. Marvel và các nhân vật liên quan thuộc bản quyền của Marvel Entertainment.",
@@ -149,6 +151,8 @@ const en: Dictionary = {
     empty: "No news yet. The feed fills in on the next build.",
     source: "Source",
     read: "Read the original",
+    updated: "Updated",
+    international: "International",
   },
   footer: {
     note: "A non-profit fan project. Marvel and related characters are trademarks of Marvel Entertainment.",

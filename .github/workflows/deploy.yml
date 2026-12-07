@@ -3,7 +3,7 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [main]
-  # Rebuild every 3 hours so the news page stays fresh (step 3 adds the fetch).
+  # Rebuild every 3 hours so the news page stays fresh.
   schedule:
     - cron: "17 */3 * * *"
   workflow_dispatch:
@@ -27,6 +27,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Fetch latest Marvel news
+        run: npm run fetch-news
       - name: Build static site
         env:
           PAGES_BASE_PATH: /${{ github.event.repository.name }}
