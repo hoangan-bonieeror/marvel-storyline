@@ -1,10 +1,11 @@
 // Fetches Marvel news from RSS feeds and writes src/data/news.json.
 // Runs in GitHub Actions before each build. A feed that fails is skipped,
 // and if every feed fails the previous file is kept.
-import { writeFile, readFile } from "node:fs/promises";
+import { writeFile } from "node:fs/promises";
 import { XMLParser } from "fast-xml-parser";
 
 const OUT = new URL("../src/data/news.json", import.meta.url);
+const PUBLIC_OUT = new URL("../public/news.json", import.meta.url);
 const MAX_PER_LANG = 30;
 const MAX_AGE_DAYS = 21;
 
@@ -35,12 +36,24 @@ function imageOf(item) {
   return html.match(/<img[^>]+src="([^"]+)"/)?.[1];
 }
 
+async function get(url, tries = 3) {
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(url, {
+        headers: { "user-agent": "marvel-storyline-news-bot/1.0 (+https://github.com)" },
+        signal: AbortSignal.timeout(20000),
+      });
+      if (res.ok) return res;
+      if (i >= tries || res.status < 500) throw new Error(`HTTP ${res.status}`);
+    } catch (err) {
+      if (i >= tries) throw err;
+    }
+    await new Promise((r) => setTimeout(r, 3000 * i));
+  }
+}
+
 async function readFeed(feed) {
-  const res = await fetch(feed.url, {
-    headers: { "user-agent": "marvel-storyline-news-bot/1.0 (+https://github.com)" },
-    signal: AbortSignal.timeout(20000),
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const res = await get(feed.url);
   const xml = parser.parse(await res.text());
   const raw = xml?.rss?.channel?.item ?? [];
   const items = Array.isArray(raw) ? raw : [raw];
@@ -81,8 +94,28 @@ results.forEach((r, i) => {
   }
 });
 
+// The live site publishes the last good news.json. If a language got
+// nothing this time (feed down), reuse that language's previous items.
+const PREVIOUS_URL = process.env.PREVIOUS_NEWS_URL;
+let previous = [];
+if (PREVIOUS_URL) {
+  try {
+    previous = (await (await get(PREVIOUS_URL, 2)).json()).items ?? [];
+    console.log(`previous: ${previous.length} items from live site`);
+  } catch (err) {
+    console.warn(`previous: unavailable (${err.message})`);
+  }
+}
+for (const lang of ["en", "vi"]) {
+  if (!all.some((it) => it.lang === lang)) {
+    const old = previous.filter((it) => it.lang === lang);
+    console.warn(`no fresh ${lang} items; reusing ${old.length} previous`);
+    all.push(...old);
+  }
+}
+
 if (all.length === 0) {
-  console.warn("No feed succeeded; keeping the previous news.json.");
+  console.warn("Nothing to write; keeping the existing news.json.");
   process.exit(0);
 }
 
@@ -109,6 +142,8 @@ const items = ["en", "vi"].flatMap((lang) =>
 );
 
 const data = { updatedAt: new Date().toISOString(), items };
-const before = await readFile(OUT, "utf8").catch(() => "");
-await writeFile(OUT, JSON.stringify(data, null, 2) + "\n");
-console.log(`wrote ${items.length} items (${before ? "replaced" : "new"} file)`);
+const json = JSON.stringify(data, null, 2) + "\n";
+await writeFile(OUT, json);
+// Also publish it with the site, so the next run can fall back on it.
+await writeFile(PUBLIC_OUT, json);
+console.log(`wrote ${items.length} items (en ${items.filter((i) => i.lang === "en").length}, vi ${items.filter((i) => i.lang === "vi").length})`);
