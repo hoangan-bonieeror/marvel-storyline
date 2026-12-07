@@ -61,7 +61,13 @@ const vi = {
   comics: {
     kicker: "Góc Comic",
     title: "Các arc dẫn lối",
-    lead: "Mục riêng dành cho comic: Doctor Doom, Secret Wars và những sự kiện đa vũ trụ. Sắp ra mắt.",
+    lead: "Mười một câu chuyện comic giúp bạn hiểu Doctor Doom, các cuộc va chạm đa vũ trụ và Secret Wars, xếp theo thứ tự xuất bản.",
+    issues: "Số phát hành",
+    creators: "Tác giả",
+    why: "Vì sao nên đọc",
+    essential: "Nên đọc trước",
+    path: "Lộ trình đọc",
+    note: "Hình minh hoạ trên trang này do dự án tự vẽ, không phải bìa truyện gốc.",
   },
   news: {
     kicker: "Bản tin",
@@ -142,7 +148,13 @@ const en: Dictionary = {
   comics: {
     kicker: "Comics corner",
     title: "The arcs that point the way",
-    lead: "A separate home for the comics: Doctor Doom, Secret Wars and the multiverse events. Coming soon.",
+    lead: "Eleven comic stories that explain Doctor Doom, the multiverse Incursions and Secret Wars, in publication order.",
+    issues: "Issues",
+    creators: "Creators",
+    why: "Why read it",
+    essential: "Read first",
+    path: "Reading path",
+    note: "Illustrations on this page are original artwork, not the real comic covers.",
   },
   news: {
     kicker: "Newsroom",

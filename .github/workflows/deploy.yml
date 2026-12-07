@@ -34,6 +34,7 @@ jobs:
       - name: Build static site
         env:
           PAGES_BASE_PATH: /${{ github.event.repository.name }}
+          SITE_ORIGIN: https://${{ github.repository_owner }}.github.io
         run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:

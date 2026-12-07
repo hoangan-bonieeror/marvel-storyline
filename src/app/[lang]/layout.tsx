@@ -30,7 +30,24 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const { lang } = await params;
   if (!isLocale(lang)) return {};
   const t = getDictionary(lang);
-  return { title: t.meta.title, description: t.meta.description };
+  const base = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+  return {
+    metadataBase: new URL(process.env.SITE_ORIGIN ?? "http://localhost:3000"),
+    title: t.meta.title,
+    description: t.meta.description,
+    alternates: {
+      canonical: `${base}/${lang}/`,
+      languages: { vi: `${base}/vi/`, en: `${base}/en/` },
+    },
+    openGraph: {
+      title: t.meta.title,
+      description: t.meta.description,
+      locale: lang === "vi" ? "vi_VN" : "en_US",
+      type: "website",
+      images: [{ url: `${base}/og.png`, width: 1200, height: 630 }],
+    },
+    twitter: { card: "summary_large_image", title: t.meta.title, description: t.meta.description, images: [`${base}/og.png`] },
+  };
 }
 
 export default async function RootLayout({ children, params }: LayoutProps<"/[lang]">) {
