@@ -5,11 +5,12 @@ import type { Dictionary } from "@/i18n/dictionaries";
 
 export default function Teasers({ lang, t }: { lang: Locale; t: Dictionary }) {
   const items = [
+    { href: `/${lang}/multiverse/`, title: t.teasers.multiverseTitle, text: t.teasers.multiverseText, tag: "3D!" },
     { href: `/${lang}/comics/`, title: t.teasers.comicsTitle, text: t.teasers.comicsText, tag: "POW!" },
     { href: `/${lang}/news/`, title: t.teasers.newsTitle, text: t.teasers.newsText, tag: "NEW!" },
   ];
   return (
-    <section className="mx-auto grid max-w-6xl gap-8 px-4 pb-28 md:grid-cols-2">
+    <section className="mx-auto grid max-w-6xl gap-8 px-4 pb-28 md:grid-cols-3">
       {items.map((it, i) => (
         <Reveal key={it.href} delay={i * 0.1}>
           <Link href={it.href} className="group relative block border border-white/15 bg-gradient-to-br from-ink-2 to-ink p-8 transition-colors hover:border-red">
