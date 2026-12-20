@@ -31,8 +31,8 @@ export const arcs: Arc[] = [
       en: "Doctor Doom's debut: an armored, masked genius and Reed Richards' old classmate, who forces the Fantastic Four back in time to steal Blackbeard's treasure.",
     },
     why: {
-      vi: "Nền tảng của mối thù Doom và Reed Richards, trục chính của Doomsday.",
-      en: "The root of the Doom vs. Reed Richards rivalry at the heart of Doomsday.",
+      vi: "Nền tảng của mối thù Doom và Reed Richards, cặp đối đầu sẽ quyết định Secret Wars.",
+      en: "The root of the Doom vs. Reed Richards rivalry that will decide Secret Wars.",
     },
   },
   {
@@ -134,8 +134,8 @@ export const arcs: Arc[] = [
       en: "Wanda Maximoff loses control and rewrites reality into a mutant-ruled world, then strips most mutants of their powers with three words: 'No more mutants.'",
     },
     why: {
-      vi: "Wanda và X-Men đều có mặt trong Doomsday; arc này cho thấy sức mạnh thay đổi thực tại của Wanda.",
-      en: "Wanda and the X-Men are both in Doomsday; this shows Wanda's reality-warping power.",
+      vi: "Wanda và X-Men đều có mặt trong Doomsday, và Wanda nằm trong số những người Doom bắt giữ để lấy sức mạnh; arc này cho thấy năng lực thay đổi thực tại của cô.",
+      en: "Wanda and the X-Men are both in Doomsday, where Wanda is among those Doom captures for her power; this shows her reality-warping strength.",
     },
   },
   {
@@ -151,8 +151,8 @@ export const arcs: Arc[] = [
       en: "Universes start crashing into each other (Incursions). The secret Illuminati must choose between destroying other Earths or letting both die, while the Avengers fracture. It ends with the multiverse collapsing.",
     },
     why: {
-      vi: "Theo các nguồn tin, Doomsday lấy cảm hứng từ 'Time Runs Out', phần dạo đầu của Secret Wars.",
-      en: "Reports say Doomsday draws on 'Time Runs Out', the lead-in to Secret Wars.",
+      vi: "Doomsday đi theo đúng tinh thần 'Time Runs Out': các vũ trụ va chạm, anh hùng thất bại, và đa vũ trụ sụp đổ thành Battleworld.",
+      en: "Doomsday follows the spirit of 'Time Runs Out': universes collide, the heroes fail, and the multiverse collapses into Battleworld.",
     },
     essential: true,
   },
@@ -169,8 +169,8 @@ export const arcs: Arc[] = [
       en: "With the multiverse destroyed, Doom steals the Beyonders' power, stitches the surviving fragments into Battleworld and rules as God Emperor. Reed Richards leads the survivors to topple him and rebuild the multiverse.",
     },
     why: {
-      vi: "Nguồn cảm hứng trực tiếp cho Avengers: Secret Wars (2027), cái kết của Multiverse Saga.",
-      en: "The direct inspiration for Avengers: Secret Wars (2027), the Multiverse Saga finale.",
+      vi: "Doomsday kết thúc đúng như mở đầu của arc này: Doom là Thần Hoàng đế của Battleworld. Đây là bản đồ đọc trước tốt nhất cho Avengers: Secret Wars (17.12.2027).",
+      en: "Doomsday ends exactly where this arc begins, with Doom as God Emperor of Battleworld. The best reading map for Avengers: Secret Wars (17 Dec 2027).",
     },
     essential: true,
   },
@@ -187,8 +187,8 @@ export const arcs: Arc[] = [
       en: "After Secret Wars, a changed Doom tries to redeem himself by taking up the Iron Man armor while Tony Stark lies in a coma.",
     },
     why: {
-      vi: "Thú vị khi Robert Downey Jr., Iron Man cũ, nay vào vai Doom.",
-      en: "A fun echo now that Robert Downey Jr., the former Iron Man, plays Doom.",
+      vi: "Càng thú vị khi Doomsday xác nhận Doom của MCU là một biến thể Tony Stark, và một Tony khác vừa rơi xuống Battleworld.",
+      en: "Even more fitting now that Doomsday reveals the MCU's Doom is a Tony Stark variant, and another Tony has just landed on Battleworld.",
     },
   },
   {
@@ -204,8 +204,8 @@ export const arcs: Arc[] = [
       en: "Having become Sorcerer Supreme after Blood Hunt, Doom declares himself Emperor of all Earth and starts to rule, forcing the heroes to decide how to respond.",
     },
     why: {
-      vi: "Arc Doom mới nhất, ra mắt cùng thời điểm Marvel quảng bá Doomsday.",
-      en: "The newest Doom arc, published as Marvel ramped up Doomsday.",
+      vi: "Arc Doom mới nhất: một góc nhìn về thế giới dưới quyền Doom, rất gần với Battleworld sau Doomsday.",
+      en: "The newest Doom arc: a look at a world under Doom's rule, close to post-Doomsday Battleworld.",
     },
   },
 ];

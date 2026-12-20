@@ -56,7 +56,7 @@ function Page({ arc, i, lang, t }: { arc: Arc; i: number; lang: Locale; t: Dicti
           </dl>
           {/* Narration box, styled like a comic caption. */}
           <p className="mt-4 border-2 border-ink bg-[#fff4d6] p-4 text-sm leading-relaxed text-ink shadow-[4px_4px_0_0_#f5b82e]">{arc.summary[lang]}</p>
-          {/* Speech bubble with the Doomsday connection. */}
+          {/* Speech bubble with the Doomsday / Secret Wars connection. */}
           <div className="relative mt-5 rounded-2xl border-2 border-paper bg-ink-2 p-4 text-sm">
             <span className="absolute -top-2.5 left-6 h-4 w-4 rotate-45 border-l-2 border-t-2 border-paper bg-ink-2" />
             <span className="font-semibold uppercase tracking-wider text-red">{t.comics.why}: </span>

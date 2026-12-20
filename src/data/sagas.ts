@@ -1,5 +1,5 @@
 // Seed timeline: MCU theatrical films in release order.
-// Recaps, characters and "watch before Doomsday" flags are added in step 2.
+// Recaps and "watch before Secret Wars" flags live in recaps-*.ts.
 
 export type Film = {
   slug: string;
@@ -73,10 +73,11 @@ export const sagas: Saga[] = [
       f("thunderbolts", "Thunderbolts*", 2025, 5),
       f("fantastic-four-first-steps", "The Fantastic Four: First Steps", 2025, 6),
       f("spider-man-brand-new-day", "Spider-Man: Brand New Day", 2026, 6),
-      f("avengers-doomsday", "Avengers: Doomsday", 2026, 6, { upcoming: true }),
+      f("avengers-doomsday", "Avengers: Doomsday", 2026, 6),
+      f("avengers-secret-wars", "Avengers: Secret Wars", 2027, 6, { upcoming: true }),
     ],
   },
 ];
 
-// Avengers: Doomsday, US theatrical release (18 Dec 2026).
-export const DOOMSDAY_RELEASE = "2026-12-18T00:00:00-08:00";
+// Avengers: Secret Wars, US theatrical release (17 Dec 2027), the Multiverse Saga finale.
+export const SECRET_WARS_RELEASE = "2027-12-17T00:00:00-08:00";

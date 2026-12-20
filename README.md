@@ -1,6 +1,6 @@
 # Marvel Storyline
 
-Website song ngữ (Tiếng Việt / English) giúp hiểu trọn cốt truyện vũ trụ Marvel trước khi *Avengers: Doomsday* ra mắt: dòng thời gian phim MCU, góc comic riêng, và bản tin Marvel tự động.
+Website song ngữ (Tiếng Việt / English) giúp hiểu trọn cốt truyện vũ trụ Marvel sau *Avengers: Doomsday* và trước *Avengers: Secret Wars* (17.12.2027): dòng thời gian phim MCU, góc comic riêng, và bản tin Marvel tự động.
 
 ## Chạy thử
 
