@@ -187,8 +187,8 @@ export const arcs: Arc[] = [
       en: "After Secret Wars, a changed Doom tries to redeem himself by taking up the Iron Man armor while Tony Stark lies in a coma.",
     },
     why: {
-      vi: "Càng thú vị khi Doomsday xác nhận Doom của MCU là một biến thể Tony Stark, và một Tony khác vừa rơi xuống Battleworld.",
-      en: "Even more fitting now that Doomsday reveals the MCU's Doom is a Tony Stark variant, and another Tony has just landed on Battleworld.",
+      vi: "Càng thú vị khi Doom của MCU mang khuôn mặt Tony Stark (phim chưa giải thích vì sao), và một Tony khác vừa rơi xuống Battleworld. Trong comic, Doom luôn là Victor von Doom, không phải Tony.",
+      en: "Even more fitting now that the MCU's Doom wears Tony Stark's face (the film doesn't explain why) and another Tony has just landed on Battleworld. In the comics, Doom is always Victor von Doom, never Tony.",
     },
   },
   {
