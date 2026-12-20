@@ -46,6 +46,7 @@ export default function SiteHeader({ lang, t }: { lang: Locale; t: Dictionary })
   const items: Item[] = [
     { href: home, label: t.nav.home },
     { href: `/${lang}/storyline/`, label: t.nav.storyline },
+    { href: `/${lang}/multiverse/`, label: t.nav.multiverse },
     { href: `/${lang}/comics/`, label: t.nav.comics },
     { href: `/${lang}/news/`, label: t.nav.news },
   ];
@@ -71,7 +72,7 @@ export default function SiteHeader({ lang, t }: { lang: Locale; t: Dictionary })
         <motion.div className="h-0.5 origin-left bg-red" style={{ scaleX: progress }} />
       </header>
       {/* Mobile: app-style tab bar at the bottom. */}
-      <nav className="fixed inset-x-0 bottom-0 z-50 flex justify-around border-t border-white/10 bg-ink/90 py-2 text-xs backdrop-blur-md sm:hidden">
+      <nav className="fixed inset-x-0 bottom-0 z-50 flex justify-around border-t border-white/10 bg-ink/90 py-2 text-[11px] backdrop-blur-md *:px-2 sm:hidden">
         <NavLinks items={items} pathname={pathname} home={home} pill="nav-pill-bottom" />
       </nav>
     </>

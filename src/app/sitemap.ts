@@ -5,7 +5,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const origin = (process.env.SITE_ORIGIN ?? "http://localhost:3000") + (process.env.NEXT_PUBLIC_BASE_PATH ?? "");
-  const pages = ["", "storyline/", "comics/", "news/"];
+  const pages = ["", "storyline/", "multiverse/", "comics/", "news/"];
   return locales.flatMap((lang) =>
     pages.map((p) => ({
       url: `${origin}/${lang}/${p}`,

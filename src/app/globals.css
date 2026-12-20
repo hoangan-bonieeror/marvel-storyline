@@ -81,3 +81,25 @@ body {
   html { scroll-behavior: auto; }
   .grain::after { animation: none; }
 }
+
+/* Universe code labels floating under each world in the 3D multiverse map. */
+.mv-label {
+  font-family: var(--font-oswald), sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  padding: 1px 6px;
+  color: var(--paper);
+  background: rgba(7, 6, 11, 0.6);
+  border: 1px solid rgba(243, 238, 230, 0.15);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s;
+}
+.mv-label:hover,
+.mv-label[data-active="true"] {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+.mv-label[data-active="true"] {
+  transform: scale(1.15);
+}
