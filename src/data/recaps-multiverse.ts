@@ -15,8 +15,8 @@ export const multiverseRecaps: Record<string, Recap> = {
     vi: "Shang-Chi phải đối mặt với cha mình, Wenwu, thủ lĩnh tổ chức Ten Rings, người bị một thực thể cổ xưa lừa mở cánh cổng ở làng Ta Lo. Cuối phim, Wong cho biết mười chiếc nhẫn đang phát tín hiệu đến một nơi chưa ai biết.",
     en: "Shang-Chi confronts his father Wenwu, leader of the Ten Rings, who is tricked by an ancient being into opening a gate at the village of Ta Lo. At the end, Wong reveals the ten rings are sending a signal to somewhere unknown.",
     doom: {
-      vi: "Shang-Chi (Simu Liu) sống sót qua Doomsday, cùng Magneto và Namor cố giữ các thế giới không va vào nhau.",
-      en: "Shang-Chi (Simu Liu) survives Doomsday, joining Magneto and Namor in trying to hold the colliding worlds apart.",
+      vi: "Ở trận cuối, Shang-Chi (Simu Liu) cùng Magneto và Namor cố giữ hai thế giới không va vào nhau. Khi chúng va chạm, cả ba được cho là đã hy sinh, dù phim không cho thấy rõ.",
+      en: "In the final battle, Shang-Chi (Simu Liu) joins Magneto and Namor in holding the last two worlds apart. When they collide, all three are presumed dead, though it isn't shown on screen.",
     },
   },
   eternals: {
@@ -40,8 +40,8 @@ export const multiverseRecaps: Record<string, Recap> = {
     vi: "Strange bảo vệ America Chavez, cô gái có khả năng nhảy giữa các vũ trụ, khỏi Wanda Maximoff đang bị sách Darkhold tha hoá. Phim giới thiệu khái niệm 'Incursion': khi hai vũ trụ va vào nhau và một bên bị huỷ diệt.",
     en: "Strange protects America Chavez, a girl who can hop between universes, from a Darkhold-corrupted Wanda Maximoff. The film introduces 'Incursions': when two universes collide and one is destroyed.",
     doom: {
-      vi: "Incursion là nền tảng của Doomsday: Doom để các vũ trụ va vào nhau để dựng nên Battleworld. Wanda và Doctor Strange nằm trong số những người bị Doom bắt giữ để lấy sức mạnh.",
-      en: "Incursions drive Doomsday: Doom lets universes collide to forge Battleworld. Wanda and Doctor Strange are among the heroes he captures to harvest their power.",
+      vi: "Incursion là nền tảng của Doomsday: Doom để các vũ trụ va vào nhau để dựng nên thế giới của riêng hắn. Wanda và Doctor Strange nằm trong số những anh hùng bị Doom bắt và đóng băng trong hầm giam.",
+      en: "Incursions drive Doomsday: Doom lets universes collide to forge a world of his own. Wanda and Doctor Strange are among the heroes he captures and freezes in his vault.",
     },
     mustWatch: true,
   },
@@ -94,8 +94,8 @@ export const multiverseRecaps: Record<string, Recap> = {
     vi: "Sam Wilson trong vai Captain America mới bị cuốn vào âm mưu nhắm vào Tổng thống Thaddeus Ross, giữa lúc các nước tranh giành adamantium từ xác Celestial. Ross biến thành Red Hulk; kẻ giật dây là Samuel Sterns.",
     en: "Sam Wilson, the new Captain America, is caught in a conspiracy against President Thaddeus Ross as nations race for adamantium from the Celestial's body. Ross becomes the Red Hulk; Samuel Sterns pulls the strings.",
     doom: {
-      vi: "Sterns từng cảnh báo 'những thế giới khác' đang đến, và Doomsday chứng minh ông đúng. Cảnh sau phim Doomsday (bản Infinity Vision) cho thấy cả một đội quân Red Hulk cưỡi khủng long trên Battleworld.",
-      en: "Sterns warned that 'other worlds' were coming, and Doomsday proves him right. Its post-credits scene (Infinity Vision screenings) shows an army of Red Hulks riding dinosaurs on Battleworld.",
+      vi: "Sterns từng cảnh báo 'những thế giới khác' đang đến, và Doomsday chứng minh ông đúng. Cảnh sau phim Doomsday (chỉ chiếu ở rạp Infinity Vision) cho thấy một nhân vật trông như Red Hulk cưỡi khủng long, nhiều khả năng ở Savage Land.",
+      en: "Sterns warned that 'other worlds' were coming, and Doomsday proves him right. Its post-credits scene (Infinity Vision theaters only) shows a Red Hulk-like figure riding a dinosaur, most likely in the Savage Land.",
     },
     mustWatch: true,
   },
@@ -112,8 +112,8 @@ export const multiverseRecaps: Record<string, Recap> = {
     vi: "Ở Earth-828 mang phong cách retro thập niên 60, Fantastic Four phải bảo vệ hành tinh khỏi Galactus, kẻ muốn lấy đứa con chưa chào đời của Reed và Sue. Sue đẩy được Galactus qua cổng không gian; bé Franklin chào đời với năng lực bí ẩn.",
     en: "On a 1960s retro-futurist Earth-828, the Fantastic Four defend their planet from Galactus, who wants Reed and Sue's unborn son. Sue pushes Galactus through a portal, and baby Franklin is born with mysterious powers.",
     doom: {
-      vi: "Doom có được bé Franklin, và cuối Doomsday cả Fantastic Four đều bị xoá ký ức, trở thành phiên bản đen tối đứng hầu bên ngai Thần Hoàng đế Doom. Trong comic, chính Reed là người lật đổ Doom ở Secret Wars.",
-      en: "Doom gets hold of baby Franklin, and by the end of Doomsday the whole Fantastic Four are memory-wiped, darker versions serving at God Emperor Doom's side. In the comics, Reed is the one who topples Doom in Secret Wars.",
+      vi: "Doom giữ bé Franklin trong hầm giam các anh hùng. Cuối Doomsday, Fantastic Four đứng bên ngai Doom, dường như đã bị thay ký ức: Reed ca ngợi Doom là đấng tạo ra thế giới. Trong comic, chính Reed là người lật đổ Doom ở Secret Wars.",
+      en: "Doom keeps baby Franklin in his vault of captured heroes. By the end of Doomsday the Fantastic Four stand at his throne, apparently with rewritten memories, as Reed praises Doom as the world's creator. In the comics, Reed is the one who topples Doom in Secret Wars.",
     },
     mustWatch: true,
   },
@@ -126,17 +126,17 @@ export const multiverseRecaps: Record<string, Recap> = {
     },
   },
   "avengers-doomsday": {
-    vi: "Doctor Doom (Robert Downey Jr.) muốn hợp nhất những vũ trụ cuối cùng còn sót lại (Earth-616 và Earth-828) để hoàn tất nghi lễ tạo ra thế giới của riêng mình. Động cơ của hắn là nỗi đau: hắn tin việc Steve Rogers ở lại quá khứ với Peggy đã gây ra vụ va chạm vũ trụ giết chết vợ Valeria và con trai Malachi. Avengers, Fantastic Four và X-Men tới Latveria để giành lại World Heart nhưng thất bại. Loki, Ant-Man, Beast, Cyclops, Nightcrawler và Thor lần lượt ngã xuống; Thor lột mặt nạ Doom và sững sờ khi thấy khuôn mặt Tony Stark; Doom nói hắn đã giết hàng ngàn Tony Stark ở khắp đa vũ trụ. Doom hiến tế James, con trai của Steve và Peggy, để hoàn tất nghi lễ. Kết phim: Doom ngồi trên ngai Thần Hoàng đế của Battleworld, Fantastic Four bị xoá ký ức đứng hầu bên cạnh, Steve bị đẩy vào đấu trường giác đấu, và một khoang Stark Solutions chở một Tony Stark khác rơi xuống hành tinh.",
-    en: "Doctor Doom (Robert Downey Jr.) wants to merge the last surviving universes (Earth-616 and Earth-828) to finish a ritual that builds a world of his own. His motive is grief: he blames Steve Rogers staying in the past with Peggy for the incursion that killed his wife Valeria and son Malachi. The Avengers, the Fantastic Four and the X-Men storm Latveria to recover the World Heart, and fail. Loki, Ant-Man, Beast, Cyclops, Nightcrawler and Thor fall; Thor unmasks Doom and is stunned to see Tony Stark's face; Doom says he has killed thousands of Tony Starks across the multiverse. Doom sacrifices James, Steve and Peggy's son, to complete the ritual. It ends with Doom enthroned as God Emperor of Battleworld, a memory-wiped Fantastic Four at his side, Steve thrown into the gladiator pits, and a Stark Solutions pod carrying a different Tony Stark crash-landing on the planet.",
+    vi: "Doctor Doom (Robert Downey Jr.) phá huỷ đa vũ trụ để dựng nên một thế giới duy nhất do hắn cai trị; vũ trụ X-Men (Earth-10005) bị huỷ giữa phim, còn Earth-616 và Earth-828 va vào nhau ở cuối. Hắn đổ lỗi cho việc Steve Rogers và Peggy đến Earth-828 đã gây ra vụ nổ giết chết vợ Valeria và con trai Malachi. Avengers, Fantastic Four và X-Men tấn công toà tháp của Doom ở Latveria để đưa World Heart (thứ Doom lấy sau khi giết Loki) về cây Yggdrasil, nhưng thất bại. Ant-Man, Beast, Cyclops, Nightcrawler và Thor ngã xuống; Thor lột mặt nạ Doom và sững sờ khi thấy khuôn mặt Tony Stark, Doom nói hắn đã giết hàng ngàn Tony Stark ở khắp đa vũ trụ. Doom hiến tế James, con trai của Steve và Peggy, để hoàn tất nghi lễ. Kết phim: Doom ngồi trên ngai, Fantastic Four dường như bị thay ký ức đứng bên cạnh, Steve chuẩn bị bước vào đấu trường giác đấu, và một khoang Stark Solutions chở Tony Stark (Robert Downey Jr.) rơi xuống thế giới mới.",
+    en: "Doctor Doom (Robert Downey Jr.) destroys the multiverse to build a single world he rules; the X-Men's universe (Earth-10005) is wiped out mid-film, and Earth-616 and Earth-828 collide at the end. He blames Steve Rogers and Peggy's arrival on Earth-828 for the blast that killed his wife Valeria and son Malachi. The Avengers, the Fantastic Four and the X-Men storm Doom's tower in Latveria to return the World Heart (which Doom took after killing Loki) to Yggdrasil, and fail. Ant-Man, Beast, Cyclops, Nightcrawler and Thor fall; Thor unmasks Doom and is stunned to see Tony Stark's face, and Doom says he has killed thousands of Tony Starks across the multiverse. Doom sacrifices James, Steve and Peggy's son, to complete his ritual. It ends with Doom on his throne, an apparently memory-rewritten Fantastic Four at his side, Steve preparing for a gladiator bout, and a Stark Solutions pod carrying Tony Stark (Robert Downey Jr.) crash-landing on the new world.",
     doom: {
-      vi: "Secret Wars bắt đầu ngay tại Battleworld. Cảnh sau phim (bản Infinity Vision) cho thấy Red Hulk cưỡi khủng long, có thể ở vùng Savage Land.",
-      en: "Secret Wars picks up on Battleworld. The post-credits scene (Infinity Vision screenings) shows Red Hulks riding dinosaurs, likely in the Savage Land.",
+      vi: "Doomsday kết thúc trên thế giới mới của Doom (fan và comic gọi là Battleworld). Cảnh sau phim chỉ chiếu ở rạp Infinity Vision cho thấy một nhân vật trông như Red Hulk cưỡi khủng long, nhiều khả năng ở Savage Land.",
+      en: "Doomsday ends on Doom's new world (Battleworld, as fans and the comics call it). The post-credits scene, shown only in Infinity Vision theaters, has a Red Hulk-like figure riding a dinosaur, most likely in the Savage Land.",
     },
     mustWatch: true,
     spoiler: true,
   },
   "avengers-secret-wars": {
-    vi: "Chương cuối của Multiverse Saga, do anh em Russo đạo diễn, tiếp nối trực tiếp Doomsday. Những anh hùng còn sót lại phải đối mặt với Battleworld của Thần Hoàng đế Doom. Marvel chưa công bố tóm tắt cốt truyện hay dàn diễn viên đầy đủ.",
-    en: "The Multiverse Saga's final chapter, directed by the Russo brothers, picks up straight after Doomsday. The surviving heroes face God Emperor Doom's Battleworld. Marvel has not released a synopsis or full cast yet.",
+    vi: "Chương cuối của Multiverse Saga, do anh em Russo đạo diễn, ra rạp 17.12.2027 và sẽ tiếp nối Doomsday. Marvel chưa công bố tóm tắt cốt truyện hay dàn diễn viên đầy đủ.",
+    en: "The Multiverse Saga's final chapter, directed by the Russo brothers, opens 17 Dec 2027 and follows Doomsday. Marvel has not released a synopsis or full cast yet.",
   },
 };

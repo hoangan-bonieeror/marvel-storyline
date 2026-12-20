@@ -23,16 +23,16 @@ export const infinityRecaps: Record<string, Recap> = {
     vi: "Thần sấm kiêu ngạo Thor bị cha là Odin đày xuống Trái Đất và tước búa Mjolnir. Trong lúc đó Loki, em trai nuôi, phát hiện mình là người Băng giá và âm mưu chiếm Asgard.",
     en: "Arrogant thunder god Thor is banished to Earth by his father Odin and stripped of Mjolnir. Meanwhile his adopted brother Loki learns he is a Frost Giant and schemes to take Asgard.",
     doom: {
-      vi: "Cả Thor và Loki đều hy sinh trong Doomsday: Loki bị Doom giết sau khi đánh cắp World Heart, Thor ngã xuống trong trận quyết đấu cuối.",
-      en: "Thor and Loki both die in Doomsday: Loki is killed by Doom after stealing the World Heart, and Thor falls in the final duel.",
+      vi: "Cả Thor và Loki đều chết trong Doomsday: Doom đã giết Loki ở tận cùng thời gian để lấy World Heart, còn Thor bị Doom hạ trong trận quyết đấu cuối.",
+      en: "Thor and Loki both die in Doomsday: Doom killed Loki at the end of time to take the World Heart, and Thor is struck down by Doom in the final duel.",
     },
   },
   "captain-america-the-first-avenger": {
     vi: "Chàng trai gầy yếu Steve Rogers trở thành siêu chiến binh trong Thế chiến II, đánh bại Red Skull và tổ chức Hydra. Anh hy sinh khi lao máy bay xuống băng và tỉnh dậy 70 năm sau.",
     en: "Scrawny Steve Rogers becomes a super-soldier in World War II and defeats Red Skull and Hydra. He crashes a plane into the ice and wakes up 70 years later.",
     doom: {
-      vi: "Steve Rogers (Chris Evans) và Peggy Carter (Hayley Atwell) là mắt xích quan trọng của Doomsday. Phim khép lại với Steve bị giam trong đấu trường giác đấu của Battleworld, sẵn sàng cho Secret Wars.",
-      en: "Steve Rogers (Chris Evans) and Peggy Carter (Hayley Atwell) are key to Doomsday. It ends with Steve held in Battleworld's gladiator pits, ready for Secret Wars.",
+      vi: "Steve Rogers (Chris Evans) và Peggy Carter (Hayley Atwell) là mắt xích quan trọng của Doomsday. Phim khép lại với Steve còn sống, chuẩn bị bước vào một trận giác đấu trên thế giới mới của Doom, sẵn sàng cho Secret Wars.",
+      en: "Steve Rogers (Chris Evans) and Peggy Carter (Hayley Atwell) are key to Doomsday. It ends with Steve alive and preparing for a gladiator bout on Doom's new world, ready for Secret Wars.",
     },
   },
   "the-avengers": {
