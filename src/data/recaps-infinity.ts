@@ -7,8 +7,8 @@ export const infinityRecaps: Record<string, Recap> = {
     vi: "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân và quyết định dùng công nghệ để bảo vệ thế giới. Câu cuối phim, 'Tôi là Iron Man', mở ra cả vũ trụ điện ảnh Marvel.",
     en: "Arms dealer Tony Stark is kidnapped in Afghanistan, builds an armored suit to escape, and turns his tech toward protecting the world. His closing line, 'I am Iron Man', launches the whole MCU.",
     doom: {
-      vi: "Robert Downey Jr. trở lại trong vai Doctor Doom, và Doomsday xác nhận Doom chính là một biến thể của Tony Stark. Cuối phim, một Tony Stark khác từ vũ trụ khác rơi xuống Battleworld: lá bài lớn cho Secret Wars.",
-      en: "Robert Downey Jr. returns as Doctor Doom, and Doomsday confirms Doom is a Tony Stark variant. At the end, a different Tony Stark from another universe crash-lands on Battleworld: a big card for Secret Wars.",
+      vi: "Robert Downey Jr. trở lại trong vai Doctor Doom. Dưới mặt nạ, Doom mang khuôn mặt Tony Stark, nhưng phim chưa giải thích mối liên hệ này. Cuối phim, một Tony Stark khác từ vũ trụ khác rơi xuống Battleworld: lá bài lớn cho Secret Wars.",
+      en: "Robert Downey Jr. returns as Doctor Doom. Under the mask, Doom has Tony Stark's face, but the film doesn't explain the link. At the end, a different Tony Stark from another universe crash-lands on Battleworld: a big card for Secret Wars.",
     },
   },
   "the-incredible-hulk": {

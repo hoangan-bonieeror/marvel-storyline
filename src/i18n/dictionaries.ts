@@ -47,7 +47,7 @@ const vi = {
     statusTitle: "Tình hình hiện tại",
     status: [
       "Doom đã thắng. Hắn hợp nhất những vũ trụ cuối cùng thành Battleworld và trị vì như Thần Hoàng đế.",
-      "Doom là một biến thể của Tony Stark. Thor phát hiện ra điều đó ngay trước khi bị giết.",
+      "Dưới mặt nạ, Doom mang khuôn mặt Tony Stark. Phim chưa giải thích vì sao, và Kevin Feige từng nói Doom không phải biến thể của Tony.",
       "Fantastic Four bị xoá ký ức và trở thành phiên bản đen tối phục vụ Doom; Reed làm cố vấn bên ngai vàng.",
       "Doom hiến tế James, con trai của Steve và Peggy. Steve bị đẩy vào đấu trường giác đấu.",
       "Một khoang Stark Solutions chở một Tony Stark khác, từ vũ trụ khác, vừa rơi xuống Battleworld.",
@@ -63,6 +63,7 @@ const vi = {
     fallen: ["Thor", "Loki", "Ant-Man", "Beast", "Cyclops", "Nightcrawler", "James Rogers", "Spider-Man (Tobey Maguire)", "Mystique (chưa rõ)"],
     questionsTitle: "Câu hỏi cho Secret Wars",
     questions: [
+      "Vì sao Doom mang khuôn mặt Tony Stark?",
       "Tony Stark mới là ai, và anh có phải người duy nhất không bị Doom kiểm soát?",
       "Steve Rogers sẽ thoát khỏi đấu trường và tập hợp kháng chiến thế nào?",
       "Reed Richards có lấy lại ký ức để lật đổ Doom như trong comic?",
@@ -168,7 +169,7 @@ const en: Dictionary = {
     statusTitle: "Where things stand",
     status: [
       "Doom won. He merged the last universes into Battleworld and rules it as God Emperor.",
-      "Doom is a Tony Stark variant. Thor finds out just before Doom kills him.",
+      "Under the mask, Doom has Tony Stark's face. The film doesn't explain why, and Kevin Feige has said Doom is not a Tony variant.",
       "The Fantastic Four are memory-wiped, darker versions serving Doom, with Reed as his adviser.",
       "Doom sacrificed James, Steve and Peggy's son. Steve has been thrown into the gladiator pits.",
       "A Stark Solutions pod carrying a different Tony Stark, from another universe, has crash-landed on Battleworld.",
@@ -184,6 +185,7 @@ const en: Dictionary = {
     fallen: ["Thor", "Loki", "Ant-Man", "Beast", "Cyclops", "Nightcrawler", "James Rogers", "Spider-Man (Tobey Maguire)", "Mystique (unclear)"],
     questionsTitle: "Questions for Secret Wars",
     questions: [
+      "Why does Doom have Tony Stark's face?",
       "Who is the new Tony Stark, and is he the only hero outside Doom's control?",
       "How does Steve Rogers escape the pits and rally a resistance?",
       "Will Reed Richards get his memory back and topple Doom, as in the comics?",
