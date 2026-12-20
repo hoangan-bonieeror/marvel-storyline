@@ -7,7 +7,7 @@ import MultiversePortal from "./MultiversePortal";
 import Countdown from "./Countdown";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
-import { DOOMSDAY_RELEASE } from "@/data/sagas";
+import { SECRET_WARS_RELEASE } from "@/data/sagas";
 
 export default function Hero({ lang, t }: { lang: Locale; t: Dictionary }) {
   const ref = useRef<HTMLElement>(null);
@@ -41,7 +41,7 @@ export default function Hero({ lang, t }: { lang: Locale; t: Dictionary }) {
           {t.hero.title.map((word, i) => (
             <span key={word + i} className="-mb-[0.12em] block overflow-hidden pt-[0.2em]">
               <motion.span
-                className={`block ${i === 1 ? "text-stroke" : ""} ${i === 2 ? "text-red" : ""}`}
+                className={`block whitespace-nowrap ${i === 1 ? "text-stroke" : ""} ${i === 2 ? "text-red" : ""}`}
                 initial={{ y: "120%" }}
                 animate={{ y: 0 }}
                 transition={{ duration: 0.9, delay: 0.15 + i * 0.12, ease: [0.16, 1, 0.3, 1] }}
@@ -71,7 +71,7 @@ export default function Hero({ lang, t }: { lang: Locale; t: Dictionary }) {
           >
             {t.hero.cta} →
           </Link>
-          <Countdown target={DOOMSDAY_RELEASE} t={t.countdown} />
+          <Countdown target={SECRET_WARS_RELEASE} t={t.countdown} />
         </motion.div>
       </motion.div>
 

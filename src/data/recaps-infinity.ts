@@ -7,8 +7,8 @@ export const infinityRecaps: Record<string, Recap> = {
     vi: "Tỷ phú vũ khí Tony Stark bị bắt cóc ở Afghanistan, tự chế bộ giáp để thoát thân và quyết định dùng công nghệ để bảo vệ thế giới. Câu cuối phim, 'Tôi là Iron Man', mở ra cả vũ trụ điện ảnh Marvel.",
     en: "Arms dealer Tony Stark is kidnapped in Afghanistan, builds an armored suit to escape, and turns his tech toward protecting the world. His closing line, 'I am Iron Man', launches the whole MCU.",
     doom: {
-      vi: "Robert Downey Jr., người đóng Iron Man, trở lại trong vai Doctor Doom.",
-      en: "Robert Downey Jr., who played Iron Man, returns as Doctor Doom.",
+      vi: "Robert Downey Jr. trở lại trong vai Doctor Doom, và Doomsday xác nhận Doom chính là một biến thể của Tony Stark. Cuối phim, một Tony Stark khác từ vũ trụ khác rơi xuống Battleworld: lá bài lớn cho Secret Wars.",
+      en: "Robert Downey Jr. returns as Doctor Doom, and Doomsday confirms Doom is a Tony Stark variant. At the end, a different Tony Stark from another universe crash-lands on Battleworld: a big card for Secret Wars.",
     },
   },
   "the-incredible-hulk": {
@@ -23,16 +23,16 @@ export const infinityRecaps: Record<string, Recap> = {
     vi: "Thần sấm kiêu ngạo Thor bị cha là Odin đày xuống Trái Đất và tước búa Mjolnir. Trong lúc đó Loki, em trai nuôi, phát hiện mình là người Băng giá và âm mưu chiếm Asgard.",
     en: "Arrogant thunder god Thor is banished to Earth by his father Odin and stripped of Mjolnir. Meanwhile his adopted brother Loki learns he is a Frost Giant and schemes to take Asgard.",
     doom: {
-      vi: "Thor và Loki đều trở lại trong Doomsday.",
-      en: "Both Thor and Loki return in Doomsday.",
+      vi: "Cả Thor và Loki đều hy sinh trong Doomsday: Loki bị Doom giết sau khi đánh cắp World Heart, Thor ngã xuống trong trận quyết đấu cuối.",
+      en: "Thor and Loki both die in Doomsday: Loki is killed by Doom after stealing the World Heart, and Thor falls in the final duel.",
     },
   },
   "captain-america-the-first-avenger": {
     vi: "Chàng trai gầy yếu Steve Rogers trở thành siêu chiến binh trong Thế chiến II, đánh bại Red Skull và tổ chức Hydra. Anh hy sinh khi lao máy bay xuống băng và tỉnh dậy 70 năm sau.",
     en: "Scrawny Steve Rogers becomes a super-soldier in World War II and defeats Red Skull and Hydra. He crashes a plane into the ice and wakes up 70 years later.",
     doom: {
-      vi: "Steve Rogers (Chris Evans) và Peggy Carter (Hayley Atwell) cùng có tên trong dàn diễn viên Doomsday.",
-      en: "Steve Rogers (Chris Evans) and Peggy Carter (Hayley Atwell) are both in the Doomsday cast.",
+      vi: "Steve Rogers (Chris Evans) và Peggy Carter (Hayley Atwell) là mắt xích quan trọng của Doomsday. Phim khép lại với Steve bị giam trong đấu trường giác đấu của Battleworld, sẵn sàng cho Secret Wars.",
+      en: "Steve Rogers (Chris Evans) and Peggy Carter (Hayley Atwell) are key to Doomsday. It ends with Steve held in Battleworld's gladiator pits, ready for Secret Wars.",
     },
   },
   "the-avengers": {
@@ -56,8 +56,8 @@ export const infinityRecaps: Record<string, Recap> = {
     vi: "Steve phát hiện Hydra đã cài cắm trong S.H.I.E.L.D. từ lâu và sát thủ Winter Soldier chính là bạn thân Bucky Barnes. S.H.I.E.L.D. sụp đổ.",
     en: "Steve discovers Hydra has long infiltrated S.H.I.E.L.D. and that the Winter Soldier is his old friend Bucky Barnes. S.H.I.E.L.D. collapses.",
     doom: {
-      vi: "Bucky (Sebastian Stan) có mặt trong Doomsday.",
-      en: "Bucky (Sebastian Stan) appears in Doomsday.",
+      vi: "Bucky (Sebastian Stan) có mặt trong Doomsday và nằm trong số anh hùng bị Doom giam giữ.",
+      en: "Bucky (Sebastian Stan) appears in Doomsday and is among the heroes Doom holds captive.",
     },
   },
   "guardians-of-the-galaxy": {
@@ -114,8 +114,8 @@ export const infinityRecaps: Record<string, Recap> = {
     vi: "Năm năm sau cú búng tay, các Avenger còn lại thực hiện 'vụ Đánh cắp Thời gian' để lấy lại sáu viên đá và đảo ngược thảm hoạ. Tony Stark hy sinh để đánh bại Thanos; Steve Rogers ở lại quá khứ với Peggy.",
     en: "Five years after the snap, the remaining Avengers pull off a 'Time Heist' to recover the Stones and undo the damage. Tony Stark sacrifices himself to defeat Thanos; Steve Rogers stays in the past with Peggy.",
     doom: {
-      vi: "Theo trailer, Doctor Doom muốn đảo ngược hệ quả của vụ Đánh cắp Thời gian, thứ có thể đã gây ra sự sụp đổ của đa vũ trụ.",
-      en: "Trailers suggest Doctor Doom wants to undo the Time Heist, which may have set off the multiverse's collapse.",
+      vi: "Lựa chọn ở lại với Peggy của Steve chính là gốc rễ của Doomsday: Doom đổ lỗi cho nó đã gây ra cuộc va chạm vũ trụ giết chết vợ và con trai hắn, và hắn trả thù bằng con trai của Steve.",
+      en: "Steve's choice to stay with Peggy is the root of Doomsday: Doom blames it for the incursion that killed his wife and son, and takes revenge through Steve's own son.",
     },
     mustWatch: true,
   },

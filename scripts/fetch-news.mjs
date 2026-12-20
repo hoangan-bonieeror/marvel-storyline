@@ -10,7 +10,7 @@ const MAX_PER_LANG = 30;
 const MAX_AGE_DAYS = 21;
 
 const FEEDS = [
-  { lang: "en", source: "Google News", url: "https://news.google.com/rss/search?q=%22Marvel+Studios%22+OR+%22Avengers%3A+Doomsday%22&hl=en-US&gl=US&ceid=US:en", filter: false },
+  { lang: "en", source: "Google News", url: "https://news.google.com/rss/search?q=%22Marvel+Studios%22+OR+%22Avengers%3A+Secret+Wars%22+OR+%22Avengers%3A+Doomsday%22&hl=en-US&gl=US&ceid=US:en", filter: false },
   { lang: "en", source: "Den of Geek", url: "https://www.denofgeek.com/feed/", filter: true },
   { lang: "en", source: "Screen Rant", url: "https://screenrant.com/feed/", filter: true },
   { lang: "en", source: "CBR", url: "https://www.cbr.com/feed/", filter: true },

@@ -1,18 +1,46 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { AnimatePresence, motion, useScroll, useSpring } from "motion/react";
 import type { Film, Saga } from "@/data/sagas";
 import { recaps } from "@/data/recaps";
 import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
+// Text that reveals a recent film's ending stays blurred until the visitor taps it.
+function SpoilerGate({ children, t }: { children: ReactNode; t: Dictionary }) {
+  const [open, setOpen] = useState(false);
+  if (open) {
+    return (
+      <motion.div initial={{ opacity: 0, filter: "blur(8px)" }} animate={{ opacity: 1, filter: "blur(0px)" }} transition={{ duration: 0.5 }}>
+        {children}
+      </motion.div>
+    );
+  }
+  return (
+    <div className="relative mt-2">
+      <div aria-hidden className="pointer-events-none select-none blur-sm">
+        {children}
+      </div>
+      <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-ink/60 p-3 text-center">
+        <p className="text-xs text-paper/80">{t.storyline.spoilerHidden}</p>
+        <button
+          onClick={() => setOpen(true)}
+          className="bg-red px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-white transition-transform hover:scale-105"
+        >
+          {t.storyline.reveal}
+        </button>
+      </div>
+    </div>
+  );
+}
+
 function Scene({ film, i, saga, lang, t }: { film: Film; i: number; saga: Saga; lang: Locale; t: Dictionary }) {
   const recap = recaps[film.slug];
   const left = i % 2 === 0;
 
   if (film.upcoming) {
-    // The finale: Avengers: Doomsday gets a full-width glowing card.
+    // The finale: Avengers: Secret Wars gets a full-width glowing card.
     return (
       <motion.article
         className="relative z-10 mx-auto ml-10 overflow-hidden border-2 border-red bg-gradient-to-br from-red/30 via-ink-2 to-violet/20 p-8 text-center md:ml-auto md:max-w-2xl"
@@ -35,6 +63,18 @@ function Scene({ film, i, saga, lang, t }: { film: Film; i: number; saga: Saga; 
     );
   }
 
+  const body = (
+    <>
+      <p className="mt-2 text-sm leading-relaxed text-paper/80">{recap ? recap[lang] : t.storyline.soon}</p>
+      {recap?.doom && (
+        <p className="mt-3 border-l-2 border-red bg-red/10 px-3 py-2 text-xs leading-relaxed text-paper/85">
+          <span className="mr-1 font-semibold uppercase tracking-wider text-red">{t.storyline.doomLink}:</span>
+          {recap.doom[lang]}
+        </p>
+      )}
+    </>
+  );
+
   return (
     <div className={`flex ${left ? "md:justify-start" : "md:justify-end"}`}>
       <span className="absolute left-4 top-6 z-10 h-3 w-3 -translate-x-1/2 rotate-45 md:left-1/2" style={{ background: saga.accent }} />
@@ -55,12 +95,10 @@ function Scene({ film, i, saga, lang, t }: { film: Film; i: number; saga: Saga; 
           )}
         </div>
         <h3 className="font-display text-2xl font-semibold uppercase leading-tight">{film.title}</h3>
-        <p className="mt-2 text-sm leading-relaxed text-paper/80">{recap ? recap[lang] : t.storyline.soon}</p>
-        {recap?.doom && (
-          <p className="mt-3 border-l-2 border-red bg-red/10 px-3 py-2 text-xs leading-relaxed text-paper/85">
-            <span className="mr-1 font-semibold uppercase tracking-wider text-red">{t.storyline.doomLink}:</span>
-            {recap.doom[lang]}
-          </p>
+        {recap?.spoiler ? (
+          <SpoilerGate t={t}>{body}</SpoilerGate>
+        ) : (
+          body
         )}
       </motion.article>
     </div>
